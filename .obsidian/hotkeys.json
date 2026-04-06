@@ -1,0 +1,26 @@
+{
+  "vlc-bridge:go-previous-frame": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "ArrowLeft"
+    }
+  ],
+  "vlc-bridge:go-next-frame": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "ArrowRight"
+    }
+  ],
+  "vlc-bridge:paste-video-path-with-timestamp": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "V"
+    }
+  ]
+}

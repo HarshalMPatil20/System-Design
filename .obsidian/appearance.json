@@ -1,0 +1,10 @@
+{
+  "theme": "system",
+  "baseFontSize": 14,
+  "cssTheme": "Underwater",
+  "accentColor": "#00acdb",
+  "textFontFamily": "Comic Sans MS,JetBrains Mono,Lucida Sans,Consolas,Cascadia Code",
+  "monospaceFontFamily": "JetBrains Mono",
+  "baseFontSizeAction": true,
+  "nativeMenus": false
+}

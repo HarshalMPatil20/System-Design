@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "5f238c9bb88db428",
+    "type": "split",
+    "children": [
+      {
+        "id": "ec8e712bcf6065f5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cdd89d42adaafa53",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tags/Scalability (Horizontal vs Vertical).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Scalability (Horizontal vs Vertical)"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e4d5d3c500d11700",
+    "type": "split",
+    "children": [
+      {
+        "id": "3ca04356940f15ba",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1dead236a02d2b5e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "99535b1ec369d30d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "251f9b6094c9fda2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 260.5
+  },
+  "right": {
+    "id": "3ddd8f00cbe23035",
+    "type": "split",
+    "children": [
+      {
+        "id": "baf665a0f9cc4e32",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5e296001f7759fbb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Processes vs Threads.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Processes vs Threads"
+            }
+          },
+          {
+            "id": "84ab00f95c701ae8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Processes vs Threads.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Processes vs Threads"
+            }
+          },
+          {
+            "id": "bc3faef345e984c1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "01499811b9e963a8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Tags/Scalability (Horizontal vs Vertical).md",
+                "followCursor": true,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Scalability (Horizontal vs Vertical)"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 309.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "github-sync:Sync with Remote": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "markdown-importer:Open format converter": false
+    }
+  },
+  "active": "cdd89d42adaafa53",
+  "lastOpenFiles": [
+    " Index.md",
+    "2. SYSTEM DESIGN FUNDAMENTALS.md",
+    "TCP Vs  UDP.md",
+    "1. FOUNDATIONS (CORE CS BASE).md",
+    "Tags/Concurrency & Parallelism.md",
+    "Tags/Scalability (Horizontal vs Vertical).md",
+    "Tags/Processes vs Threads.md",
+    "src/Pasted image 20260406162411.png",
+    "src/Pasted image 20260406161945.png",
+    "Tags/Untitled 1.base",
+    "Tags/Untitled.base",
+    "Untitled.canvas",
+    "Tags/2026-04-06.md",
+    "Drawing 2026-04-06 00.14.42.excalidraw.md",
+    "Tags/Locks & Deadlocks.md",
+    "Untitled 1",
+    "Untitled",
+    ". Index.md",
+    "src/Pasted image 20260406004436.png",
+    "src/Pasted image 20260406004124.png",
+    "src/Pasted image 20260406003656.png",
+    "src",
+    "1. FOUNDATIONS (CORE CS BASE)/1. FOUNDATIONS (CORE CS BASE).md",
+    "Tags/Drawing 2026-04-05 22.48.54.excalidraw.md",
+    "🧱 1. FOUNDATIONS (CORE CS BASE).md",
+    "1. FOUNDATIONS (CORE CS BASE)",
+    "Welcome.md",
+    "create a link.md",
+    ".md",
+    "Tags",
+    "System Design/Introduction.md",
+    "DSA/Graphs/Traversal 3.md",
+    "DSA/Graphs/6. Shortest Distance.md",
+    "DSA/Graphs/5. DSU.md",
+    "DSA/Graphs/4. Bipartite.md",
+    "DSA/Graphs/3. Topological Sort.md",
+    "DSA/Graphs/2. Cycle Detection.md",
+    "DSA/Graphs/1. Traversal.md",
+    "graph.excalidraw.md",
+    "src/Pasted Image 20260404020437_647.png",
+    "src/Pasted Image 20260404020107_395.png",
+    "src/Pasted Image 20260404015346_722.png",
+    "src/Pasted Image 20260404013725_068.png",
+    "src/Screenshot 2026-04-04 001649.png",
+    "Excalidraw/Kahn's Algorithm.md",
+    "DSA/Graphs/Untitled.canvas",
+    "Excalidraw",
+    "DSA/Graphs",
+    "SQL/Untitled.canvas"
+  ]
+}
